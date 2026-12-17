@@ -1,15 +1,248 @@
 <!doctype html>
-<html lang="en">
+<html lang="zh-Hant">
     <head>
         <meta charset="utf-8">
         <meta name="viewport" content="width=device-width, initial-scale=1">
-        <title>Bootstrap with Vite</title>
+        <meta name="theme-color" content="#101412">
+        <meta name="description" content="2027 未來科技論壇，探索人類、智慧與永續共生的下一種可能。2027 年 1 月 21–22 日，台北南港展覽館。">
+        <title>未來共感 — 2027 未來科技論壇</title>
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Noto+Sans+TC:wght@400;500;600;700;800&display=swap" rel="stylesheet">
         <script type="module" src="./js/main.js"></script>
     </head>
-<body>
-<div class="container py-4 px-3 mx-auto">
-    <h1>Hello, Bootstrap and Vite!</h1>
-    <button class="btn btn-primary">Primary button</button>
-</div>
-</body>
+    <body>
+        <header class="site-header">
+            <nav class="navbar navbar-expand-lg container site-nav" aria-label="主要導覽">
+                <a class="brand" href="#top" aria-label="未來共感，回到首頁">
+                    <span class="brand-mark" aria-hidden="true">F<span>↗</span></span>
+                    <span class="brand-name">未來共感<small>FUTURE IN SYNC</small></span>
+                </a>
+                <button class="navbar-toggler nav-toggle" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav" aria-controls="mainNav" aria-expanded="false" aria-label="切換導覽選單">
+                    <span></span><span></span>
+                </button>
+                <div class="collapse navbar-collapse justify-content-end" id="mainNav">
+                    <div class="navbar-nav align-items-lg-center">
+                        <a class="nav-link" href="#about">關於論壇</a>
+                        <a class="nav-link" href="#agenda">議程</a>
+                        <a class="nav-link" href="#speakers">講者</a>
+                        <a class="nav-link" href="#venue">活動資訊</a>
+                        <a class="nav-cta" href="#contact">立即報名 <span aria-hidden="true">↗</span></a>
+                    </div>
+                </div>
+            </nav>
+        </header>
+
+        <main>
+            <section class="hero" id="top">
+                <div class="hero-grid" aria-hidden="true"></div>
+                <div class="hero-orbit orbit-one" aria-hidden="true"></div>
+                <div class="hero-orbit orbit-two" aria-hidden="true"></div>
+                <div class="hero-orbit orbit-three" aria-hidden="true"></div>
+                <div class="hero-content container">
+                    <div class="hero-copy">
+                        <p class="eyebrow"><span class="live-dot"></span> TAIPEI · JAN 21—22, 2027</p>
+                        <h1>未來，<br>與你<span class="text-lime">共感。</span></h1>
+                        <p class="hero-description">科技不只是更快的答案，<br class="mobile-break">而是重新想像人類與世界的方式。</p>
+                        <div class="hero-actions">
+                            <a class="button button-lime" href="#contact">預留席次 <span aria-hidden="true">↗</span></a>
+                            <a class="text-link" href="#about">探索論壇 <span aria-hidden="true">↓</span></a>
+                        </div>
+                        <div class="hero-meta">
+                            <span><strong>02</strong> DAYS</span>
+                            <span><strong>12</strong> VOICES</span>
+                            <span><strong>∞</strong> POSSIBILITIES</span>
+                        </div>
+                    </div>
+                    <div class="hero-art" aria-hidden="true">
+                        <div class="art-glow"></div>
+                        <div class="art-core"><div class="art-core-inner"></div></div>
+                        <span class="art-label label-top">HUMAN / MACHINE</span>
+                        <span class="art-label label-side">SYNCING 2027</span>
+                        <span class="art-cross cross-one">＋</span>
+                        <span class="art-cross cross-two">＋</span>
+                    </div>
+                    <div class="hero-bottom">
+                        <span>一場關於明日的對話</span>
+                        <a href="#about" aria-label="向下捲動">SCROLL TO EXPLORE <span>↓</span></a>
+                    </div>
+                </div>
+            </section>
+
+            <section class="intro-section section-pad" id="about">
+                <div class="container intro-layout">
+                    <p class="section-kicker"><span>01</span> THE BIG QUESTION</p>
+                    <div class="intro-copy">
+                        <h2>當科技不斷進化，<br>我們想成為<span class="text-lime">怎樣的人？</span></h2>
+                        <div class="intro-bottom">
+                            <p>AI、永續、城市與生活正以前所未有的速度交會。這兩天，讓我們把目光從「科技能做什麼」，移向「我們想一起創造什麼」。</p>
+                            <span class="intro-aside">A BETTER FUTURE<br>IS A SHARED ONE.</span>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section class="agenda-section section-pad" id="agenda">
+                <div class="container">
+                    <div class="section-heading">
+                        <div>
+                            <p class="section-kicker"><span>02</span> TWO DAYS, ONE FUTURE</p>
+                            <h2>論壇議程<span class="heading-period">.</span></h2>
+                        </div>
+                        <p class="heading-note">IDEAS THAT MOVE US FORWARD</p>
+                    </div>
+                    <div class="agenda-tabs" aria-label="論壇日期">
+                        <span class="agenda-day active"><b>DAY 01</b><span>01.21 THU</span></span>
+                        <span class="agenda-day"><b>DAY 02</b><span>01.22 FRI · SOON</span></span>
+                    </div>
+                    <div class="agenda-list">
+                        <article class="agenda-item">
+                            <time>09:00 <span>09:30</span></time>
+                            <div class="agenda-type">OPENING</div>
+                            <div class="agenda-title">開場：寫給未來的一封信</div>
+                            <span class="agenda-arrow" aria-hidden="true">↗</span>
+                        </article>
+                        <article class="agenda-item">
+                            <time>09:30 <span>10:20</span></time>
+                            <div class="agenda-type">KEYNOTE</div>
+                            <div class="agenda-title">與 AI 共創：智慧時代的人類新角色</div>
+                            <span class="agenda-arrow" aria-hidden="true">↗</span>
+                        </article>
+                        <article class="agenda-item">
+                            <time>10:40 <span>11:30</span></time>
+                            <div class="agenda-type">PANEL</div>
+                            <div class="agenda-title">讓城市呼吸：科技如何推進永續生活</div>
+                            <span class="agenda-arrow" aria-hidden="true">↗</span>
+                        </article>
+                        <article class="agenda-item">
+                            <time>13:30 <span>14:20</span></time>
+                            <div class="agenda-type">FIRESIDE</div>
+                            <div class="agenda-title">從晶片到雲端，下一波創新的起點</div>
+                            <span class="agenda-arrow" aria-hidden="true">↗</span>
+                        </article>
+                        <article class="agenda-item">
+                            <time>15:00 <span>16:00</span></time>
+                            <div class="agenda-type">WORKSHOP</div>
+                            <div class="agenda-title">想像力實驗室：設計一個更好的明天</div>
+                            <span class="agenda-arrow" aria-hidden="true">↗</span>
+                        </article>
+                    </div>
+                    <p class="agenda-footnote">* 議程及講者資訊以活動現場公告為準。</p>
+                </div>
+            </section>
+
+            <section class="speakers-section section-pad" id="speakers">
+                <div class="container">
+                    <div class="section-heading">
+                        <div>
+                            <p class="section-kicker"><span>03</span> THE PEOPLE SHAPING TOMORROW</p>
+                            <h2>觀點，來自<span class="text-lime">不同未來。</span></h2>
+                        </div>
+                        <a class="text-link desktop-link" href="#contact">與講者現場交流 <span aria-hidden="true">↗</span></a>
+                    </div>
+                    <div class="speaker-grid">
+                        <article class="speaker-card">
+                            <div class="speaker-image image-one"><img src="https://images.unsplash.com/photo-1551836022-d5d88e9218df?auto=format&amp;fit=crop&amp;w=800&amp;q=85" alt="論壇講者林以澄" loading="lazy"><span class="speaker-index">01 / 04</span></div>
+                            <div class="speaker-info"><div><h3>林以澄</h3><p>人本 AI 研究者</p></div><span class="speaker-symbol">↗</span></div>
+                            <p class="speaker-topic">讓人工智慧，保有人類的溫度</p>
+                        </article>
+                        <article class="speaker-card">
+                            <div class="speaker-image image-two"><img src="https://images.unsplash.com/photo-1560250097-0b93528c311a?auto=format&amp;fit=crop&amp;w=800&amp;q=85" alt="論壇講者陳奕廷" loading="lazy"><span class="speaker-index">02 / 04</span></div>
+                            <div class="speaker-info"><div><h3>陳奕廷</h3><p>永續城市策略顧問</p></div><span class="speaker-symbol">↗</span></div>
+                            <p class="speaker-topic">城市可以成為最好的自然夥伴</p>
+                        </article>
+                        <article class="speaker-card">
+                            <div class="speaker-image image-three"><img src="https://images.unsplash.com/photo-1580489944761-15a19d654956?auto=format&amp;fit=crop&amp;w=800&amp;q=85" alt="論壇講者周予安" loading="lazy"><span class="speaker-index">03 / 04</span></div>
+                            <div class="speaker-info"><div><h3>周予安</h3><p>未來教育設計師</p></div><span class="speaker-symbol">↗</span></div>
+                            <p class="speaker-topic">在變動的世界裡，學會持續學習</p>
+                        </article>
+                        <article class="speaker-card">
+                            <div class="speaker-image image-four"><img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&amp;fit=crop&amp;w=800&amp;q=85" alt="論壇講者許博翔" loading="lazy"><span class="speaker-index">04 / 04</span></div>
+                            <div class="speaker-info"><div><h3>許博翔</h3><p>科技創業家</p></div><span class="speaker-symbol">↗</span></div>
+                            <p class="speaker-topic">創新不只是發明，而是重新連結</p>
+                        </article>
+                    </div>
+                    <p class="speaker-note">更多講者即將公布 <span aria-hidden="true">✳</span></p>
+                </div>
+            </section>
+
+            <section class="venue-section section-pad" id="venue">
+                <div class="container">
+                    <div class="section-heading">
+                        <div>
+                            <p class="section-kicker"><span>04</span> PLAN YOUR VISIT</p>
+                            <h2>在台北，<span class="text-lime">相見。</span></h2>
+                        </div>
+                        <p class="heading-note">TAIPEI NANGANG EXHIBITION CENTER</p>
+                    </div>
+                    <div class="venue-grid">
+                        <div class="venue-main">
+                            <div class="venue-map" aria-label="台北南港展覽館周邊示意圖" role="img">
+                                <span class="map-line line-a"></span><span class="map-line line-b"></span><span class="map-line line-c"></span>
+                                <span class="map-label map-label-a">南港路</span><span class="map-label map-label-b">經貿二路</span>
+                                <span class="map-pin"><span></span></span>
+                                <span class="map-place">南港展覽館<br><small>TAIPEI NANGANG</small></span>
+                                <span class="map-coordinates">25°03'  N<br>121°36'  E</span>
+                            </div>
+                            <div class="venue-address"><span>VENUE</span><p>台北南港展覽館 2 館<br>台北市南港區經貿二路 2 號</p><a href="https://maps.google.com/?q=台北南港展覽館2館" target="_blank" rel="noreferrer">在地圖上查看 <span aria-hidden="true">↗</span></a></div>
+                        </div>
+                        <div class="venue-details">
+                            <article class="info-card">
+                                <span class="info-number">01</span><div><h3>怎麼前往</h3><p>捷運板南線／文湖線至「南港展覽館站」，步行約 5 分鐘。亦可搭乘台鐵、高鐵至南港站轉乘捷運。</p></div><span class="info-icon" aria-hidden="true">↗</span>
+                            </article>
+                            <article class="info-card">
+                                <span class="info-number">02</span><div><h3>活動時間</h3><p>2027 年 1 月 21 日（四）— 1 月 22 日（五）<br>每日 09:00 開放入場</p></div><span class="info-icon" aria-hidden="true">↗</span>
+                            </article>
+                            <article class="info-card">
+                                <span class="info-number">03</span><div><h3>住宿優惠</h3><p>論壇參與者可享合作旅宿專屬優惠。完成報名後，優惠資訊將寄送至您的電子信箱。</p></div><span class="info-icon" aria-hidden="true">↗</span>
+                            </article>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section class="contact-section section-pad" id="contact">
+                <div class="container contact-layout">
+                    <div class="contact-copy">
+                        <p class="section-kicker"><span>05</span> YOUR NEXT CHAPTER STARTS HERE</p>
+                        <h2>下一個未來，<br>有你<span class="text-lime">一起。</span></h2>
+                        <p>留下聯絡資訊，搶先收到論壇最新消息與報名通知。</p>
+                        <a class="contact-email" href="mailto:hello@futureinsync.tw">hello@futureinsync.tw <span aria-hidden="true">↗</span></a>
+                    </div>
+                    <form class="contact-form" id="contactForm">
+                        <div class="form-row">
+                            <label for="name">你的名字 <span>*</span></label>
+                            <input id="name" name="name" type="text" placeholder="怎麼稱呼你？" autocomplete="name" required>
+                        </div>
+                        <div class="form-row">
+                            <label for="email">電子信箱 <span>*</span></label>
+                            <input id="email" name="email" type="email" placeholder="you@example.com" autocomplete="email" required>
+                        </div>
+                        <div class="form-row">
+                            <label for="message">想對我們說的話 <small>選填</small></label>
+                            <textarea id="message" name="message" rows="2" placeholder="想了解什麼，或期待在論壇遇見什麼？"></textarea>
+                        </div>
+                        <button class="button button-lime submit-button" type="submit">送出訊息 <span aria-hidden="true">↗</span></button>
+                        <p class="form-feedback" id="formFeedback" role="status" aria-live="polite"></p>
+                        <p class="form-note" id="privacy">本展示表單不會儲存個人資料；正式報名時將另行提供隱私權說明。</p>
+                    </form>
+                </div>
+            </section>
+        </main>
+
+        <footer class="site-footer">
+            <div class="container footer-top">
+                <a class="brand" href="#top" aria-label="未來共感，回到首頁">
+                    <span class="brand-mark" aria-hidden="true">F<span>↗</span></span>
+                    <span class="brand-name">未來共感<small>FUTURE IN SYNC</small></span>
+                </a>
+                <p>讓未來，不只被想像。<br><span>MAKE TOMORROW, TOGETHER.</span></p>
+                <a class="back-top" href="#top">BACK TO TOP <span aria-hidden="true">↑</span></a>
+            </div>
+            <div class="container footer-bottom">
+                <span>© 2027 FUTURE IN SYNC FORUM</span>
+                <span>TAIPEI, TAIWAN <span class="footer-dot">●</span> MADE FOR WHAT'S NEXT</span>
+            </div>
+        </footer>
+    </body>
 </html>
